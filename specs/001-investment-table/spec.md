@@ -52,8 +52,8 @@ Como usuario, quiero ver la moneda con su símbolo correspondiente para evitar c
 
 ### Edge Cases
 
-- ¿Qué ocurre cuando no hay inversiones para mostrar?
-- ¿Cómo se muestra una inversión con moneda sin tasa de conversión disponible?
+- ¿Qué ocurre cuando no hay inversiones para mostrar? Se muestra un mensaje "No hay inversiones" y se oculta la tabla.
+- ¿Cómo se muestra una inversión con moneda sin tasa de conversión disponible? Se muestra "N/A" en el valor en pesos.
 
 ## Requirements *(mandatory)*
 
@@ -63,7 +63,11 @@ Como usuario, quiero ver la moneda con su símbolo correspondiente para evitar c
 - **FR-002**: El sistema MUST incluir columnas de origen de inversión, tipo de inversión, moneda con símbolo, monto en moneda de origen y valor en pesos.
 - **FR-003**: El sistema MUST mantener el valor en pesos igual al monto original cuando la moneda es pesos.
 - **FR-004**: El sistema MUST convertir inversiones en dólares a pesos usando el tipo de cambio definido para el día.
+- **FR-006**: El sistema MUST mostrar "N/A" en el valor en pesos cuando la moneda no tiene tasa de conversión definida.
+- **FR-007**: El sistema MUST mostrar el mensaje "No hay inversiones" y ocultar la tabla cuando no existan registros.
 - **FR-005**: El sistema MUST mostrar el símbolo de moneda correspondiente al tipo de moneda.
+- **FR-008**: El sistema MUST usar los símbolos: ARS "$", USD "US$", EUR "€".
+- **FR-009**: El sistema MUST mostrar el valor en pesos con 2 decimales.
 
 ### Key Entities *(include if feature involves data)*
 
@@ -78,6 +82,7 @@ Como usuario, quiero ver la moneda con su símbolo correspondiente para evitar c
 - **SC-002**: Las conversiones de USD a pesos se calculan correctamente en el 100% de los casos con tasa definida.
 - **SC-003**: Un usuario puede identificar la moneda y su símbolo en menos de 5 segundos por fila.
 - **SC-004**: La tabla se renderiza en menos de 1 segundo con hasta 100 registros.
+- **SC-005**: Los valores en pesos se muestran con 2 decimales en el 100% de las filas.
 
 ## Assumptions
 
@@ -85,3 +90,12 @@ Como usuario, quiero ver la moneda con su símbolo correspondiente para evitar c
 - Para el MVP, la única tasa fija disponible es USD=1400 pesos; otras monedas requieren una tasa configurada para convertir a pesos.
 - No se requiere agrupación ni totales en esta primera versión.
 - El alcance inicial no incluye edición de inversiones desde la interfaz.
+
+## Clarifications
+
+### Session 2026-05-08
+
+- Q: ¿Cómo se muestra una inversión con moneda sin tasa de conversión disponible? → A: Mostrar "N/A" en el valor en pesos.
+- Q: ¿Qué se muestra cuando no hay inversiones? → A: Mostrar "No hay inversiones" y ocultar la tabla.
+- Q: ¿Qué símbolos de moneda se deben usar? → A: ARS "$", USD "US$", EUR "€".
+- Q: ¿Cómo se redondea el valor en pesos? → A: Mostrar 2 decimales.
