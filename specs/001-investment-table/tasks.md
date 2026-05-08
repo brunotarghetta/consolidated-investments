@@ -30,7 +30,8 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 - [ ] T004 Create currency constants and exchange rates in `app/src/constants/currency.js`
 - [ ] T005 [P] Create formatting helpers for moneda y números in `app/src/utils/formatters.js`
-- [ ] T006 [P] Define sample investments dataset in `app/src/data/investments.js`
+- [ ] T006 [P] Implement 2-decimal formatting for valores en pesos in `app/src/utils/formatters.js`
+- [ ] T007 [P] Define sample investments dataset in `app/src/data/investments.js`
 
 **Checkpoint**: Foundation ready - user story implementation can now begin
 
@@ -44,11 +45,11 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 ### Implementation for User Story 1
 
-- [ ] T007 [P] [US1] Create InvestmentTable component skeleton in `app/src/components/InvestmentTable.jsx`
-- [ ] T008 [US1] Render table columns and rows in `app/src/components/InvestmentTable.jsx`
-- [ ] T009 [US1] Add empty state message logic in `app/src/components/InvestmentTable.jsx`
-- [ ] T010 [US1] Wire InvestmentTable into main layout in `app/src/App.jsx`
-- [ ] T011 [US1] Apply responsive table layout with Tailwind classes in `app/src/components/InvestmentTable.jsx`
+- [ ] T008 [P] [US1] Create InvestmentTable component skeleton in `app/src/components/InvestmentTable.jsx`
+- [ ] T009 [US1] Render table columns and rows in `app/src/components/InvestmentTable.jsx`
+- [ ] T010 [US1] Add empty state message logic in `app/src/components/InvestmentTable.jsx`
+- [ ] T011 [US1] Wire InvestmentTable into main layout in `app/src/App.jsx`
+- [ ] T012 [US1] Apply responsive table layout with Tailwind classes in `app/src/components/InvestmentTable.jsx`
 
 **Checkpoint**: User Story 1 functional and independently testable
 
@@ -62,9 +63,9 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 ### Implementation for User Story 2
 
-- [ ] T012 [US2] Implement conversion logic using exchange rates in `app/src/utils/formatters.js`
-- [ ] T013 [US2] Compute and render valor en pesos in `app/src/components/InvestmentTable.jsx`
-- [ ] T014 [US2] Add N/A fallback for missing rates in `app/src/components/InvestmentTable.jsx`
+- [ ] T013 [US2] Implement conversion logic using exchange rates in `app/src/utils/formatters.js`
+- [ ] T014 [US2] Compute and render valor en pesos in `app/src/components/InvestmentTable.jsx`
+- [ ] T015 [US2] Add N/A fallback for missing rates in `app/src/components/InvestmentTable.jsx`
 
 **Checkpoint**: User Story 2 functional and independently testable
 
@@ -78,8 +79,8 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 ### Implementation for User Story 3
 
-- [ ] T015 [US3] Add currency symbol mapping in `app/src/constants/currency.js`
-- [ ] T016 [US3] Render currency symbol in table currency column in `app/src/components/InvestmentTable.jsx`
+- [ ] T016 [US3] Add currency symbol mapping in `app/src/constants/currency.js`
+- [ ] T017 [US3] Render currency symbol in table currency column in `app/src/components/InvestmentTable.jsx`
 
 **Checkpoint**: All user stories functional and independently testable
 
@@ -89,8 +90,9 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 **Purpose**: Docs and consistency
 
-- [ ] T017 [P] Verify quickstart steps and update if needed in `specs/001-investment-table/quickstart.md`
-- [ ] T018 [P] Review accessibility (contrast, focus states) in `app/src/App.jsx`
+- [ ] T018 [P] Manual performance check: render 100 rows <1s (SC-004) and note result in `specs/001-investment-table/quickstart.md`
+- [ ] T019 [P] Verify quickstart steps and update if needed in `specs/001-investment-table/quickstart.md`
+- [ ] T020 [P] Review accessibility (contrast, focus states) in `app/src/App.jsx`
 
 ---
 
@@ -113,7 +115,7 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 - T002, T003 can run in parallel
 - T004, T005, T006 can run in parallel
-- T007 and T011 can run in parallel after T004-T006
+- T008 and T012 can run in parallel after T004-T007
 
 ---
 
