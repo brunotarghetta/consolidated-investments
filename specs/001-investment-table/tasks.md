@@ -18,9 +18,9 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 **Purpose**: Project initialization and base styling
 
-- [ ] T001 Configure Tailwind + tokens estilo VS Code en `app/tailwind.config.js`
-- [ ] T002 [P] Add Tailwind base layers and CSS variables in `app/src/index.css`
-- [ ] T003 [P] Clean up default styles for Vite template in `app/src/App.css`
+- [x] T001 Configure Tailwind + tokens estilo VS Code en `app/tailwind.config.js`
+- [x] T002 [P] Add Tailwind base layers and CSS variables in `app/src/index.css`
+- [x] T003 [P] Clean up default styles for Vite template in `app/src/App.css`
 
 ---
 
@@ -28,10 +28,10 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 **Purpose**: Shared data and utilities for all stories
 
-- [ ] T004 Create currency constants and exchange rates in `app/src/constants/currency.js`
-- [ ] T005 [P] Create formatting helpers for moneda y números in `app/src/utils/formatters.js`
-- [ ] T006 [P] Implement 2-decimal formatting for valores en pesos in `app/src/utils/formatters.js`
-- [ ] T007 [P] Define sample investments dataset in `app/src/data/investments.js`
+- [x] T004 Create currency constants and exchange rates in `app/src/constants/currency.js`
+- [x] T005 [P] Create formatting helpers for moneda y números in `app/src/utils/formatters.js`
+- [x] T006 [P] Implement 2-decimal formatting for valores en pesos in `app/src/utils/formatters.js`
+- [x] T007 [P] Define sample investments dataset in `app/src/data/investments.js`
 
 **Checkpoint**: Foundation ready - user story implementation can now begin
 
@@ -45,11 +45,11 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 ### Implementation for User Story 1
 
-- [ ] T008 [P] [US1] Create InvestmentTable component skeleton in `app/src/components/InvestmentTable.jsx`
-- [ ] T009 [US1] Render table columns and rows in `app/src/components/InvestmentTable.jsx`
-- [ ] T010 [US1] Add empty state message logic in `app/src/components/InvestmentTable.jsx`
-- [ ] T011 [US1] Wire InvestmentTable into main layout in `app/src/App.jsx`
-- [ ] T012 [US1] Apply responsive table layout with Tailwind classes in `app/src/components/InvestmentTable.jsx`
+- [x] T008 [P] [US1] Create InvestmentTable component skeleton in `app/src/components/InvestmentTable.jsx`
+- [x] T009 [US1] Render table columns and rows in `app/src/components/InvestmentTable.jsx`
+- [x] T010 [US1] Add empty state message logic in `app/src/components/InvestmentTable.jsx`
+- [x] T011 [US1] Wire InvestmentTable into main layout in `app/src/App.jsx`
+- [x] T012 [US1] Apply responsive table layout with Tailwind classes in `app/src/components/InvestmentTable.jsx`
 
 **Checkpoint**: User Story 1 functional and independently testable
 
@@ -63,9 +63,9 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 ### Implementation for User Story 2
 
-- [ ] T013 [US2] Implement conversion logic using exchange rates in `app/src/utils/formatters.js`
-- [ ] T014 [US2] Compute and render valor en pesos in `app/src/components/InvestmentTable.jsx`
-- [ ] T015 [US2] Add N/A fallback for missing rates in `app/src/components/InvestmentTable.jsx`
+- [x] T013 [US2] Implement conversion logic using exchange rates in `app/src/utils/formatters.js`
+- [x] T014 [US2] Compute and render valor en pesos in `app/src/components/InvestmentTable.jsx`
+- [x] T015 [US2] Add N/A fallback for missing rates in `app/src/components/InvestmentTable.jsx`
 
 **Checkpoint**: User Story 2 functional and independently testable
 
@@ -79,8 +79,8 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 ### Implementation for User Story 3
 
-- [ ] T016 [US3] Add currency symbol mapping in `app/src/constants/currency.js`
-- [ ] T017 [US3] Render currency symbol in table currency column in `app/src/components/InvestmentTable.jsx`
+- [x] T016 [US3] Add currency symbol mapping in `app/src/constants/currency.js`
+- [x] T017 [US3] Render currency symbol in table currency column in `app/src/components/InvestmentTable.jsx`
 
 **Checkpoint**: All user stories functional and independently testable
 
@@ -90,9 +90,9 @@ description: "Task list for Consolidación de inversiones en tabla"
 
 **Purpose**: Docs and consistency
 
-- [ ] T018 [P] Manual performance check: render 100 rows <1s (SC-004) and note result in `specs/001-investment-table/quickstart.md`
-- [ ] T019 [P] Verify quickstart steps and update if needed in `specs/001-investment-table/quickstart.md`
-- [ ] T020 [P] Review accessibility (contrast, focus states) in `app/src/App.jsx`
+- [x] T018 [P] Manual performance check: render 100 rows <1s (SC-004) and note result in `specs/001-investment-table/quickstart.md`
+- [x] T019 [P] Verify quickstart steps and update if needed in `specs/001-investment-table/quickstart.md`
+- [x] T020 [P] Review accessibility (contrast, focus states) in `app/src/App.jsx`
 
 ---
 
