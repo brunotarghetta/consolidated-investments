@@ -1,50 +1,34 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Consolidated Investments Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Código limpio y legible
+Cada cambio debe ser claro, pequeño y fácil de mantener. Prefiere nombres explícitos, funciones cortas y responsabilidades únicas. Evita duplicación y comenta solo para aportar contexto no evidente. Cualquier complejidad extra debe estar justificada.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Simplicidad primero
+Aplica YAGNI y KISS. Implementa solo lo necesario para el objetivo actual. Si hay múltiples opciones, elige la más simple y con menor superficie de mantenimiento.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. UX responsiva y accesible
+La interfaz debe adaptarse a móviles, tablets y desktop. Usa layouts fluidos, tipografía escalable, estados de interacción claros y contraste suficiente. Mantén tiempos de carga y respuesta bajos.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Dependencias mínimas
+Evita agregar librerías si puede resolverse con capacidades nativas o utilidades existentes. Cada dependencia nueva requiere una razón clara de valor y un plan de mantenimiento.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Consistencia visual
+Mantén una identidad visual coherente. Usa el sistema de diseño (Tailwind) de forma consistente y evita estilos ad-hoc que rompan la armonía del UI.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Stack y restricciones técnicas
+- Frontend obligatorio: React + Vite.
+- Estilos: Tailwind CSS como solución principal.
+- Mantener compatibilidad con navegadores modernos.
+- Evitar dependencias pesadas que repliquen capacidades ya presentes.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Calidad y entrega
+- Cada cambio debe mantener el código limpio y coherente con los principios.
+- Prefiere componentes pequeños, reutilizables y bien tipados.
+- Antes de publicar, validar que el UI se comporta correctamente en tamaños móviles y desktop.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+Esta constitución tiene prioridad sobre otras prácticas. Cualquier cambio requiere documentación, justificación y revisión. Todas las contribuciones deben verificar cumplimiento de principios, stack y UX responsiva.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-05-08 | **Last Amended**: 2026-05-08
